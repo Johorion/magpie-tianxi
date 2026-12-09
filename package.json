@@ -1,0 +1,53 @@
+{
+  "name": "magpie-tianxi",
+  "version": "0.1.7",
+  "description": "magpie / OpenCode 供应商插件：反代「天禧AI」（联想天禧个人智能体）的 AI 网关。本机客户端/浏览器登录态或粘贴 token，能量额度卡片、订阅计划、每日自动签到、自动任务、超能模式领取、云主机额度、请求心跳节流（与官方桌面端同节奏防风控）。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./server": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "tianxi-core.mjs",
+    "README.md",
+    "LICENSE",
+    "icon.png"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "provider",
+    "auth",
+    "tianxi",
+    "lenovo",
+    "天禧"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Johorion/magpie-tianxi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Johorion/magpie-tianxi/issues"
+  },
+  "homepage": "https://github.com/Johorion/magpie-tianxi#readme",
+  "engines": {
+    "node": ">=22"
+  },
+  "magpie": {
+    "name": "天禧AI 内置模型",
+    "icon": "https://raw.githubusercontent.com/Johorion/magpie-tianxi/main/icon.png",
+    "maxConcurrency": 1,
+    "providers": [
+      "tianxi"
+    ],
+    "summary": {
+      "zh": "反代本机「天禧AI」（联想天禧个人智能体）的 AI 网关；本机客户端/浏览器登录态自动读取，能量/订阅/云主机额度卡片，每日自动签到、自动任务、超能模式领取，请求按官方桌面端节奏节流防风控。",
+      "en": "Reverse-proxy Lenovo Tianxi AI via local client/browser login; energy, subscription, cloud-host quota cards, daily auto check-in, task automation, supermode claim, rate-limited heartbeat."
+    }
+  }
+}
